@@ -10,20 +10,6 @@ I am a Full-Stack Developer / DevOps Engineer.
 - ⚡ Fun fact: I can drink 3 cups of coffee a day and still sleep well.
 - 🎮 Player of FiveM roleplay, FFA, and Mobile Legends.
 
----
-
-### 🛠️ Tech Stack & Tools
-
-| Category | Technology & Tools |
-| :--- | :--- |
-| **Frontend** | `React.js`, `Next.js`, `Vue.js`, `TypeScript`, `Tailwind CSS`, `HTML5/CSS3` |
-| **Backend** | `Node.js`, `Express.js`, `RESTful APIs` |
-| **Database & ORM** | `PostgreSQL`, `MySQL`, `Prisma` |
-| **DevOps & Cloud** | `Docker`, `Terraform`, `AWS`, `Nginx`, `Linux/Ubuntu` |
-| **CI/CD & Version Control** | `GitHub Actions`, `GitLab CI`, `Git`, `GitHub`, `Docker Hub` |
-
----
-
 ### 📬 Connect with Me
 
 - 🌐 Portfolio: https://adiwijaya-portofolio-weld.vercel.app
