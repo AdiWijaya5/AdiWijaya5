@@ -10,8 +10,6 @@ I am a Full-Stack Developer / DevOps Engineer.
 - ⚡ Fun fact: I can drink 3 cups of coffee a day and still sleep well.
 - 🎮 Player of FiveM roleplay, FFA, and Mobile Legends.
 
-Support me
-<a href="[https://buymeacoffee.com](https://buymeacoffee.com/adiwijaya)"> Buy Me A Coffee! ☕ </a>
 ---
 
 ### 🛠️ Tech Stack & Tools
@@ -30,3 +28,6 @@ Support me
 
 - 🌐 Portfolio: [adiwijaya-portofolio.com](https://adiwijaya-portofolio.com)
 - 📧 Email: adiwijaya5699@gmail.com
+
+### Support me
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/adiwijaya)
